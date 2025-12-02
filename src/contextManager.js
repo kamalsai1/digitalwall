@@ -3,7 +3,7 @@ import React, { createContext, useContext, useState } from 'react';
 const DataContext = createContext();
 
 export const DataProvider = ({ children }) => {
-  const [dataVal, setData] = useState([]); // Your data state
+  const [dataVal, setData] = useSta([]); // Your data state
 
   const updateData = (newData) => {
     setData(newData);
