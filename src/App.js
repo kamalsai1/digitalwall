@@ -2,7 +2,7 @@ import './App.css';
 import React from 'react';
 import Home from './components/Home.js'
 import PostsMain from './components/PostsMain.js';
-import { DataProvider } from './contextManager'
+import { DataPvider } from './contextManager'
 import {BrowserRouter, Route, Routes} from 'react-router-dom'
 
 function App() {
